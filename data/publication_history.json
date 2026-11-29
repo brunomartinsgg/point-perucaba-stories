@@ -169,6 +169,16 @@
       "media_id": "18085094846343919",
       "status": "SUCCESS",
       "weekday": "Sábado"
+    },
+    "2026-11-29": {
+      "container_id": "17951863341357574",
+      "date": "2026-11-29",
+      "error_message": null,
+      "executed_at": "2026-11-29T08:00:37-03:00",
+      "image_name": "domingo.jpg",
+      "media_id": "17957549850297880",
+      "status": "SUCCESS",
+      "weekday": "Domingo"
     }
   }
 }
