@@ -329,6 +329,16 @@
       "media_id": "17980522950152660",
       "status": "SUCCESS",
       "weekday": "Terça-feira"
+    },
+    "2026-12-16": {
+      "container_id": "17953955718357574",
+      "date": "2026-12-16",
+      "error_message": null,
+      "executed_at": "2026-12-16T01:52:59-03:00",
+      "image_name": "quarta.jpg",
+      "media_id": "18154676326562992",
+      "status": "SUCCESS",
+      "weekday": "Quarta-feira"
     }
   }
 }
