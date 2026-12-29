@@ -459,6 +459,16 @@
       "media_id": "18364425526221090",
       "status": "SUCCESS",
       "weekday": "Segunda-feira"
+    },
+    "2026-12-29": {
+      "container_id": "17955708600357574",
+      "date": "2026-12-29",
+      "error_message": null,
+      "executed_at": "2026-12-29T08:00:42-03:00",
+      "image_name": "terca.jpg",
+      "media_id": "17937403620426939",
+      "status": "SUCCESS",
+      "weekday": "Terça-feira"
     }
   }
 }
