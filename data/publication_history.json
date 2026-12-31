@@ -479,6 +479,16 @@
       "media_id": "17944030842123026",
       "status": "SUCCESS",
       "weekday": "Quarta-feira"
+    },
+    "2026-12-31": {
+      "container_id": "17955979656357574",
+      "date": "2026-12-31",
+      "error_message": null,
+      "executed_at": "2026-12-31T08:00:53-03:00",
+      "image_name": "quinta.jpg",
+      "media_id": "18102318164136132",
+      "status": "SUCCESS",
+      "weekday": "Quinta-feira"
     }
   }
 }
