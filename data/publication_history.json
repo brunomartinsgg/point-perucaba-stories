@@ -489,6 +489,16 @@
       "media_id": "18102318164136132",
       "status": "SUCCESS",
       "weekday": "Quinta-feira"
+    },
+    "2027-01-01": {
+      "container_id": "17956193685357574",
+      "date": "2027-01-01",
+      "error_message": null,
+      "executed_at": "2027-01-01T08:00:34-03:00",
+      "image_name": "sexta.jpg",
+      "media_id": "18135479062846302",
+      "status": "SUCCESS",
+      "weekday": "Sexta-feira"
     }
   }
 }
